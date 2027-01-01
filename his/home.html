@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>CarePad</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../fonts/jost.css">
+<link rel="stylesheet" href="../styles.css">
+<link rel="manifest" href="../icons/app.webmanifest">
+<link rel="apple-touch-icon" href="../icons/icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="CarePad">
+<meta name="robots" content="noindex">
+</head>
+<body>
+<main>
+<section class="phone" id="his-phone">
+  <header class="today">
+    <div class="topline"><small id="his-date"></small><button class="plain" id="his-back">Back to today</button><button class="plain" id="open-profile" data-go="profile.html">Profile</button></div>
+    <h1 id="his-title" tabindex="-1"></h1>
+    <p id="his-next"></p>
+    <div id="ask">
+      <p id="ask-heading"></p>
+      <blockquote id="ask-words"></blockquote>
+      <p id="his-feeling"></p>
+      <div class="choices" id="replies"></div>
+    </div>
+    <button class="plain" id="open-phase">What this phase means</button>
+  </header>
+
+  <div class="block" id="more-block">
+    <h2>Other ideas</h2>
+    <ul class="tips" id="tips"></ul>
+  </div>
+
+  <div class="block" id="advice-block">
+    <h2>What not to do</h2>
+    <p id="avoid"></p>
+  </div>
+
+  <div class="block" id="calendar-block">
+    <div class="topline"><h2>Look ahead</h2><button class="plain" id="his-today">Back to today</button></div>
+    <div id="his-calendar"></div>
+    <p id="viewed-phase" role="status"></p>
+  </div>
+
+  <dialog class="his-popup" id="phase-popup" aria-labelledby="phase-popup-title">
+    <h2 id="phase-popup-title"></h2>
+    <p id="phase-body"></p>
+    <p id="phase-feeling"></p>
+    <button class="primary" data-close>Close</button>
+  </dialog>
+</section>
+</main>
+
+<div class="sample-days" role="group" aria-labelledby="sample-days-label">
+  <span id="sample-days-label">See another day</span>
+  <div class="choices" id="sample-days"></div>
+</div>
+<footer class="about"><p>This is a demo. The sample names and dates are made up. Nothing you type is sent, and it is saved only in this browser. Phases are estimated from dates, so don’t rely on them for contraception.</p></footer>
+
+<script src="../app.js"></script>
+</body>
+</html>

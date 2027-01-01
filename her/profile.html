@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>Profile, CarePad</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../fonts/jost.css">
+<link rel="stylesheet" href="../styles.css">
+<link rel="manifest" href="../icons/app.webmanifest">
+<link rel="apple-touch-icon" href="../icons/icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="CarePad">
+<meta name="robots" content="noindex">
+</head>
+<body>
+<main>
+<section class="phone" id="her-phone">
+  <div id="her-profile">
+  <header class="today"><button class="plain" id="close-profile" data-go="home.html">Close profile</button><h1>Profile</h1></header>
+  <div class="block">
+    <h2>About you</h2>
+    <label class="field" for="her-name">Your name<input type="text" id="her-name" data-name="herName" maxlength="20" autocomplete="off"></label>
+    <label class="field" for="partner-name">Your partner’s name<input type="text" id="partner-name" data-name="partnerName" maxlength="20" autocomplete="off"></label>
+    <p id="gender-label">Your gender</p>
+    <div class="choices" id="genders" role="group" aria-labelledby="gender-label"></div>
+  </div>
+  <div class="block">
+    <h2>Your cycle</h2>
+    <div class="step"><span>Period lasts</span><button data-setting="periodLength" data-by="-1" aria-label="One day shorter">−</button><output id="period-length"></output><button data-setting="periodLength" data-by="1" aria-label="One day longer">+</button></div>
+    <div class="step"><span>Comes every</span><button data-setting="cycleLength" data-by="-1" aria-label="Cycle one day shorter">−</button><output id="cycle-length"></output><button data-setting="cycleLength" data-by="1" aria-label="Cycle one day longer">+</button></div>
+  </div>
+  <div class="block">
+    <h2>What <span class="partner-name"></span> can see</h2>
+    <label class="check" for="share-phase">Calendar<input type="checkbox" id="share-phase"></label>
+    <label class="check" for="share-symptoms">Physical symptoms<input type="checkbox" id="share-symptoms"></label>
+    <label class="check" for="share-moods">Moods<input type="checkbox" id="share-moods"></label>
+    <p id="sharing-summary"></p>
+  </div>
+  <div class="block log-out">
+    <button id="log-out">Log out</button>
+  </div>
+  </div>
+</section>
+</main>
+
+<script src="../app.js"></script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>Your last period, CarePad</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="fonts/jost.css">
+<link rel="stylesheet" href="styles.css">
+<link rel="manifest" href="icons/app.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="CarePad">
+<meta name="robots" content="noindex">
+</head>
+<body>
+<main class="phone" id="onboarding-cycle">
+  <header class="today">
+    <div class="topline"><small>Step 3 of 4</small><button class="plain" data-go="onboarding-profile.html?role=tracker">Back</button></div>
+    <h1>When was your last period?</h1>
+    <p>Tap the days below.</p>
+  </header>
+  <div class="block">
+    <div id="her-calendar"></div>
+    <button class="plain" id="her-today">Back to today</button>
+  </div>
+  <div class="block">
+    <button class="primary" data-go="refer-partner.html">Next</button>
+  </div>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>

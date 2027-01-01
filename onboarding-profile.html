@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>About you, CarePad</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="fonts/jost.css">
+<link rel="stylesheet" href="styles.css">
+<link rel="manifest" href="icons/app.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="CarePad">
+<meta name="robots" content="noindex">
+</head>
+<body>
+<main class="phone">
+  <header class="today">
+    <div class="topline"><small id="step">Step 2 of 4</small><button class="plain" id="back" data-go="onboarding-role.html">Back</button></div>
+    <h1>About you</h1>
+  </header>
+  <form class="block">
+    <label class="field" for="your-name">Your name<input type="text" id="your-name" maxlength="20" autocomplete="off"></label>
+    <p id="gender-label">Your gender</p>
+    <div class="choices" id="genders" role="group" aria-labelledby="gender-label"></div>
+    <label class="field" for="their-name">Your partner’s name<input type="text" id="their-name" maxlength="20" autocomplete="off"></label>
+    <button class="primary">Next</button>
+    <p role="status" id="form-status"></p>
+  </form>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>CarePad</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../fonts/jost.css">
+<link rel="stylesheet" href="../styles.css">
+<link rel="manifest" href="../icons/app.webmanifest">
+<link rel="apple-touch-icon" href="../icons/icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="CarePad">
+<meta name="robots" content="noindex">
+</head>
+<body>
+<main>
+<section class="phone" id="her-phone">
+  <div id="her-home">
+  <header class="today">
+    <div class="topline"><small id="her-date"></small><button class="plain" id="open-profile" data-go="profile.html">Profile</button></div>
+    <h1 id="her-title" tabindex="-1"></h1>
+    <p id="her-next"></p>
+    <button class="plain" id="period-ended"></button>
+  </header>
+
+  <div class="block">
+    <h2 id="request-heading"></h2>
+    <div class="choices" id="suggestions"></div>
+    <textarea id="request" rows="2" maxlength="200" aria-labelledby="request-heading" placeholder="Pizza and no questions"></textarea>
+    <button class="primary" id="send">Send to <span class="partner-name"></span></button>
+    <p role="status" id="request-status"></p>
+    <div id="sent">
+      <p id="sent-line"></p>
+      <p role="status" id="jake-reply"><b></b></p>
+      <div class="topline">
+        <button class="plain" id="take-back">Take it back</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="block">
+    <h2>Tap your period days</h2>
+    <div class="choices" id="start-shortcuts"><button id="started-today">Started today</button><button id="started-yesterday">Started yesterday</button></div>
+    <div id="her-calendar"></div>
+    <button class="plain" id="her-today">Back to today</button>
+  </div>
+
+  <div class="block">
+    <button class="row" id="open-feeling"><span>How are you feeling?</span><small id="feeling-now"></small></button>
+    <button class="row" id="open-usual"><span>What usually helps</span></button>
+  </div>
+  </div>
+
+  <dialog class="her-popup" id="feeling-popup" aria-labelledby="feeling-heading">
+    <h2 id="feeling-heading">How are you feeling?</h2>
+    <p id="feeling-visibility"></p>
+    <div class="choices" id="symptoms" role="group" aria-label="Physical symptoms"></div>
+    <div class="choices" id="moods" role="group" aria-label="Moods"></div>
+    <button class="primary" data-close>Done</button>
+  </dialog>
+  <dialog class="her-popup" id="usual-popup" aria-labelledby="usual-heading">
+    <h2 id="usual-heading">What usually helps</h2>
+    <p id="usual-intro"></p>
+    <div id="usual-help"></div>
+    <button class="plain" id="open-other-phases">Add the other phases</button>
+    <button class="primary" data-close>Done</button>
+  </dialog>
+</section>
+</main>
+
+<div class="sample-days" role="group" aria-labelledby="sample-days-label">
+  <span id="sample-days-label">See another day</span>
+  <div class="choices" id="sample-days"></div>
+</div>
+<footer class="about"><p>This is a demo. The sample names and dates are made up. Nothing you type is sent, and it is saved only in this browser. Phases are estimated from dates, so don’t rely on them for contraception.</p></footer>
+
+<script src="../app.js"></script>
+</body>
+</html>

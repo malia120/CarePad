@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>Refer your partner, CarePad</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="fonts/jost.css">
+<link rel="stylesheet" href="styles.css">
+<link rel="manifest" href="icons/app.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="CarePad">
+<meta name="robots" content="noindex">
+</head>
+<body>
+<main class="phone">
+  <header class="today">
+    <div class="topline"><small>Step 4 of 4</small><button class="plain" data-go="onboarding-cycle.html">Back</button></div>
+    <h1>Refer your partner</h1>
+  </header>
+  <div class="block">
+    <p>Give this code to <span class="partner-name"></span>.</p>
+    <p class="code" id="invite-code"></p>
+    <button id="copy-code">Copy code</button>
+    <p role="status" id="copy-status"></p>
+    <button class="primary" data-go="her/home.html">Next</button>
+  </div>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>

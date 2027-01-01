@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>Log in, CarePad</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="fonts/jost.css">
+<link rel="stylesheet" href="styles.css">
+<link rel="manifest" href="icons/app.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="CarePad">
+<meta name="robots" content="noindex">
+</head>
+<body>
+<main class="phone">
+  <header class="today">
+    <button class="plain" data-go="index.html">Back</button>
+    <h1>Log in</h1>
+  </header>
+  <form class="block" novalidate>
+    <label class="field" for="email">Your email<input type="text" id="email" inputmode="email" autocomplete="email" autocapitalize="none" spellcheck="false"></label>
+    <button class="primary">Next</button>
+    <p role="status" id="form-status"></p>
+    <small>Demo login. Nothing is sent.</small>
+  </form>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
